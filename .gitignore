@@ -1,0 +1,20 @@
+# segredos
+.env
+
+# referências: mudam a cada leva, não vão para o repositório
+Criativos Referência/*
+!Criativos Referência/.gitkeep
+
+# tudo que é gerado (temporário)
+Criativos_Gerados/
+Criativos_Prontos/
+Criativos_Figma/assets/
+
+# python / sistema
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini

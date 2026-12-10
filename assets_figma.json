@@ -1,0 +1,50 @@
+{
+  "_como_usar": "Cada item de 'imagens' vira Criativos_Figma/assets/<nome>.png. 'tamanho': 1024x1024, 1536x1024 ou 1024x1536. O pedido de 'sem texto' é adicionado sozinho ao prompt. 'telas' recorta a tela do celular dos mockups da pasta Mockups/ (caixa = esquerda, topo, direita, base, em pixels).",
+  "imagens": {
+    "foto_story": {
+      "tamanho": "1024x1024",
+      "prompt": "Fotografia lifestyle realista de uma terapeuta holística brasileira de uns 35 anos, cabelo cacheado, sentada num sofá claro de linho, olhando sorridente para o celular que segura, luz natural suave de janela, plantas, velas e tons terrosos e lilás. Enquadramento do busto para cima, a pessoa ocupa o centro-direita, e a parte de baixo da foto é uma manta clara e neutra (para receber um degradê). Aspecto de anúncio profissional."
+    },
+    "cenario_mesa": {
+      "tamanho": "1024x1024",
+      "prompt": "Fotografia de produto vista de cima em ângulo levemente inclinado de uma bancada de mármore claro em tom lilás e creme num espaço de terapia holística: cristais de ametista, uma vela acesa pequena, um ramo de eucalipto, uma xícara de chá e pedras de massagem nos cantos. Centro da imagem LIVRE e limpo (nenhum celular, nenhum objeto no centro), luz natural suave, tons lilás, creme e dourado. Profundidade de campo rasa."
+    },
+    "cena_expectativa": {
+      "tamanho": "1536x1024",
+      "prompt": "Fotografia realista de uma escrivaninha de madeira clara vista de frente, parede lilás-acinzentada ao fundo. À ESQUERDA um notebook aberto com a tela acesa mostrando apenas um degradê lilás suave, sem texto nenhum; à DIREITA uma pilha alta e bagunçada de cadernos, papéis e post-its amassados, desorganizada. Iluminação suave, composição simétrica, parte superior da imagem com parede vazia."
+    },
+    "ilustracao_terapeuta": {
+      "tamanho": "1024x1024",
+      "prompt": "Ilustração vetorial infantil e acolhedora, estilo cartoon plano com contornos suaves, de uma terapeuta holística de cabelo rosa-coral sentada em posição de lótus meditando de olhos fechados e sorrindo, sobre uma nuvem azul-marinho com estrelinhas amarelas, uma lua crescente, cristais lilás, uma folha verde e uma flor de lótus rosa, um foguete de brinquedo e planetas pequenos ao redor. Cores: azul-marinho, lilás, rosa, ciano e amarelo. Fundo cinza claro liso (#EDEDED), sem sombras no fundo, personagem e objetos bem recortados, composição centralizada com margem generosa."
+    }
+  },
+  "telas": {
+    "tela_lavanda": {
+      "mockup": "Helena Carvalho_ Bem-Estar Holístico.png",
+      "caixa": [
+        282,
+        112,
+        803,
+        1292
+      ]
+    },
+    "tela_mistico": {
+      "mockup": "Espaço Lua Serena_ Terapias Integrativas.png",
+      "caixa": [
+        338,
+        52,
+        856,
+        1238
+      ]
+    },
+    "tela_natureza": {
+      "mockup": "Tela de Spa da Terapeuta Holística.png",
+      "caixa": [
+        344,
+        92,
+        858,
+        1232
+      ]
+    }
+  }
+}

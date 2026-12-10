@@ -1,0 +1,116 @@
+[
+  {
+    "id": "01-exclusivo-terapeutas",
+    "angulo": "Exclusividade: feito só para terapeuta holística",
+    "refs": [
+      "logo",
+      "mistico"
+    ],
+    "headline": "Feito só para terapeutas holísticas.",
+    "sub": "Não é um criador de sites qualquer. O AuraSite entende o seu trabalho.",
+    "cta": "CRIAR MEU SITE GRÁTIS",
+    "layout": "Fundo roxo profundo com gradiente, detalhes dourados, atmosfera mística e elegante. O celular do mockup místico (Espaço Lua Serena) grande e centralizado, levemente inclinado, brilhando, ocupando a metade inferior e vazando um pouco da borda. Título em serifa elegante branca no topo, com 'terapeutas holísticas' em dourado. Pequenas luas, estrelas e cristais flutuando. CTA em pílula dourada com texto roxo escuro.",
+    "texto_principal": "O AuraSite não é um construtor de sites genérico. Ele foi feito só para terapeutas holísticas: os textos, os exemplos e as perguntas frequentes são pensados para o seu universo. Crie grátis e veja o seu site pronto antes de assinar.",
+    "titulo_anuncio": "O site feito só para terapeutas"
+  },
+  {
+    "id": "02-forma-profissional",
+    "angulo": "Autoridade: a forma mais profissional de apresentar seu trabalho",
+    "refs": [
+      "logo",
+      "lavanda"
+    ],
+    "headline": "A forma mais profissional de apresentar o seu trabalho.",
+    "sub": "Seu nome, suas terapias e o seu WhatsApp em um só lugar.",
+    "cta": "VER COMO FICA",
+    "layout": "Layout editorial de revista, fundo off-white creme com muito espaço vazio. Título enorme em serifa preta/roxo escuro à esquerda, ocupando metade da arte. O celular do mockup lavanda grande à direita, cortado pela borda inferior, com sombra suave. Uma linha fina roxa separa o subtítulo. Sem pílulas, sem velas, visual minimalista de marca premium. CTA como texto sublinhado com seta, ou botão retangular fino roxo.",
+    "texto_principal": "Quem chega no seu Instagram quer entender rápido quem você é e o que você oferece. Com o AuraSite você apresenta o seu trabalho do jeito mais profissional: seu nome, suas terapias e o botão de WhatsApp em um link só.",
+    "titulo_anuncio": "Apresente seu trabalho com profissionalismo"
+  },
+  {
+    "id": "03-cada-uma-com-sua-cara",
+    "angulo": "Personalização: cada terapeuta tem o seu jeito",
+    "refs": [
+      "logo",
+      "lavanda",
+      "natureza",
+      "mistico"
+    ],
+    "headline": "Cada terapeuta tem o seu jeito. O seu site também.",
+    "sub": "Escolha o estilo que combina com o seu trabalho.",
+    "cta": "CRIAR O MEU",
+    "layout": "Três celulares lado a lado em leque, cada um com um mockup diferente (lavanda, verde natureza e místico roxo escuro), usando exatamente as telas dos mockups enviados. Fundo degradê suave de lilás para creme. Título no topo em serifa grande. Pequenos rótulos sob cada celular: 'Delicado', 'Natural', 'Místico'. CTA em pílula roxa no rodapé.",
+    "texto_principal": "Reiki, florais, tarô, massagem, yoga. Cada terapeuta tem uma energia própria, e o seu site precisa mostrar isso. No AuraSite você escolhe o estilo que combina com o seu trabalho e a IA escreve os textos.",
+    "titulo_anuncio": "Um site com a sua cara"
+  },
+  {
+    "id": "04-link-da-bio-comparacao",
+    "angulo": "Comparação: lista de links comum x vitrine do seu trabalho",
+    "refs": [
+      "logo",
+      "lavanda"
+    ],
+    "headline": "Seu link da bio é uma lista de links ou uma vitrine?",
+    "sub": "Uma página para cada terapia, com perguntas frequentes e WhatsApp.",
+    "cta": "TESTAR GRATUITAMENTE",
+    "layout": "Arte dividida ao meio na vertical. Metade esquerda em cinza claro e sem graça, com um celular mostrando uma lista simples de botões genéricos 'Link 1', 'Link 2', 'Link 3' e um X cinza. Metade direita em lilás vibrante, com o celular do mockup lavanda, brilhando, com um check roxo. Rótulos pequenos no topo de cada lado: 'Comum' e 'AuraSite'. Título centralizado no topo. CTA em pílula roxa embaixo.",
+    "texto_principal": "Uma lista de links não explica o que você faz. O AuraSite transforma o link da bio em uma vitrine: uma página para cada terapia, com o que é, como é a sessão, perguntas frequentes e botão de WhatsApp.",
+    "titulo_anuncio": "Link da bio que vende o seu trabalho"
+  },
+  {
+    "id": "05-foto-terapeuta-celular",
+    "angulo": "Humano: o que o cliente encontra quando clica no seu link",
+    "refs": [
+      "logo",
+      "natureza"
+    ],
+    "headline": "Quando seu cliente clica no seu link, o que ele encontra?",
+    "sub": "Dê a ele um site que mostra o trabalho.",
+    "cta": "",
+    "layout": "Fotografia realista estilo lifestyle de uma mulher brasileira de uns 35 anos, de cabelo cacheado, sentada num sofá claro, sorrindo para a tela de um celular que ela segura, com luz natural de janela, plantas e tons terrosos e verde sálvia. O celular mostra a tela do mockup verde natureza. Título em branco com sombra suave sobreposto no alto da foto, em sans-serif bold. Sem faixa, sem tarja e sem botão no rodapé: a foto segue limpa até a borda inferior. Sem moldura, foto ocupa a arte inteira.",
+    "texto_principal": "O cliente viu o seu post, gostou e clicou no link da bio. O que ele encontra? Com o AuraSite, ele cai num site bonito com as suas terapias, perguntas frequentes e botão direto para o seu WhatsApp.",
+    "titulo_anuncio": "O que o seu cliente encontra no seu link?"
+  },
+  {
+    "id": "07-whatsapp-mensagem-pronta",
+    "angulo": "Benefício: WhatsApp com mensagem pronta",
+    "refs": [
+      "logo",
+      "lavanda"
+    ],
+    "headline": "A cliente já chega dizendo o que quer.",
+    "sub": "Cada terapia do seu site abre o WhatsApp com mensagem pronta.",
+    "cta": "CRIAR MEU SITE",
+    "layout": "Visual de interface de conversa de WhatsApp em tons suaves. Fundo creme-esverdeado claro. Um celular grande no centro mostrando uma conversa: mensagem recebida da cliente 'Oi! Vi seu site e quero saber mais sobre Reiki.' e uma resposta curta 'Oi! Vou te explicar tudo.' Acima do celular, pequeno cartão flutuante do mockup lavanda com um botão 'Agendar atendimento' ligado por uma seta curva ao chat. Título em sans-serif bold verde-escuro e roxo no topo. CTA em pílula roxa.",
+    "texto_principal": "Quando a cliente clica no botão de uma terapia, o WhatsApp abre com uma mensagem pronta dizendo qual atendimento ela quer. Menos perguntas repetidas e mais conversa de verdade.",
+    "titulo_anuncio": "Cliente direto no seu WhatsApp"
+  },
+  {
+    "id": "08-conversa-com-ia",
+    "angulo": "Facilidade: você conversa, a IA monta",
+    "refs": [
+      "logo",
+      "natureza"
+    ],
+    "headline": "Você conversa. A IA monta o seu site.",
+    "sub": "Sem código. Sem complicação. Pronto em poucos minutos.",
+    "cta": "TESTAR GRATUITAMENTE",
+    "layout": "Fluxo da esquerda para a direita, fundo lilás claro com formas orgânicas. À esquerda, balões de chat arredondados: da IA 'Qual terapia você oferece?' e da terapeuta 'Reiki e florais.' Uma seta brilhante leva ao celular do mockup verde natureza à direita, já com o site pronto. Pequenas estrelinhas lilás. Título grande em sans-serif roxo escuro no topo. CTA em pílula roxa.",
+    "texto_principal": "Não precisa entender de tecnologia. Você responde algumas perguntas, como numa conversa, e a IA escreve a sua apresentação e a página de cada terapia. Em poucos minutos o site está pronto e você vê tudo antes de assinar.",
+    "titulo_anuncio": "A IA monta o seu site em minutos"
+  },
+  {
+    "id": "09-qualquer-terapia",
+    "angulo": "Abrangência: qualquer que seja a sua terapia",
+    "refs": [
+      "logo",
+      "mistico"
+    ],
+    "headline": "Qualquer que seja a sua terapia, ela ganha uma página.",
+    "sub": "Do Reiki ao tarô, com o que é, como é a sessão e valores.",
+    "cta": "CRIAR O MEU",
+    "layout": "Fundo creme quente com ilustrações delicadas em aquarela lilás (folhas, lua, cristal). Nuvem de etiquetas arredondadas em lilás, rosa e dourado com os nomes das terapias: Reiki, Florais, Tarô terapêutico, Aromaterapia, Constelação, Cristais, Yoga, Meditação, Massagem relaxante, Auriculoterapia, Radiestesia, Barras de Access. No centro, o celular do mockup místico pequeno. Título em serifa grande roxa. CTA em pílula roxa.",
+    "texto_principal": "Reiki, florais, tarô, aromaterapia, constelação, cristais, yoga, massagem e muito mais. No AuraSite cada terapia ganha a sua própria página, com o que é, como é a sessão, perguntas frequentes e valores.",
+    "titulo_anuncio": "Uma página para cada terapia"
+  }
+]
